@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+html, body { padding: 0; margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji"; color: #0f172a; background: #f8fafc; }
+main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+label { font-weight: 600; }
+textarea { width: 100%; min-height: 220px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 12px; padding: 12px; }
+input[type="number"] { width: 140px; }
+button { background: #0ea5e9; color: white; border: 0; padding: 10px 14px; border-radius: 8px; cursor: pointer; }
+button:disabled { background: #94a3b8; cursor: not-allowed; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+.card { background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; box-shadow: 0 1px 0 rgba(0,0,0,0.03); }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.small { color: #475569; font-size: 12px; }
+pre { background: #0b1020; color: #e5e7eb; padding: 12px; overflow: auto; border-radius: 10px; }
+svg { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; width: 100%; height: auto; }
